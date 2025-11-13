@@ -1,0 +1,62 @@
+Запрос 1: Регистрация
+Method: POST
+
+URL: {{ base_url }}/auth/register
+
+Body (JSON):
+
+json
+{
+  "name": "Insomnia User",
+  "email": "insomnia@test.com",
+  "password": "password123",
+  "username": "insomniatest"
+}
+
+Запрос 2: Логин
+Method: POST
+
+URL: {{ base_url }}/auth/login
+
+Body (JSON):
+
+json
+{
+  "email": "insomnia@test.com",
+  "password": "password123"
+}
+
+Запрос 3: Получить wishes (защищенный роут)
+Method: GET
+
+URL: {{ base_url }}/wishes
+
+Запрос 4: Создать wish
+Method: POST
+
+URL: {{ base_url }}/wishes
+
+Body (JSON):
+
+json
+{
+  "title": "Test Wish from Insomnia",
+  "description": "Created via API testing",
+  "link": "https://example.com",
+  "priority": "HIGH"
+}
+
+Запрос 5: Обновить токен
+Method: POST
+
+URL: {{ base_url }}/auth/refresh
+
+Запрос 6: Logout
+Method: POST
+
+URL: {{ base_url }}/auth/logout
+
+
+npm run start:dev
+
+npm run dev

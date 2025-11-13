@@ -63,7 +63,7 @@ export default function AddWishForm({ onClose, onWishAdded }: AddWishFormProps) 
     return (
         <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4">
             <div className="bg-white rounded-lg p-6 w-full max-w-md">
-                <h2 className="text-2xl font-bold mb-4">Add New Wish</h2>
+                <h2 className="text-2xl font-bold mb-4">Добавить новый желаемый товар</h2>
 
                 {error && (
                     <div className="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded mb-4">
@@ -73,7 +73,7 @@ export default function AddWishForm({ onClose, onWishAdded }: AddWishFormProps) 
 
                 <form onSubmit={handleSubmit} className="space-y-4">
                     <div>
-                        <label className="block text-sm font-medium text-gray-700">Title *</label>
+                        <label className="block text-sm font-medium text-gray-700">Название *</label>
                         <input
                             type="text"
                             name="title"
@@ -81,45 +81,45 @@ export default function AddWishForm({ onClose, onWishAdded }: AddWishFormProps) 
                             value={formData.title}
                             onChange={handleChange}
                             className="mt-1 block w-full border border-gray-300 rounded-md px-3 py-2"
-                            placeholder="Enter wish title"
+                            placeholder="Введите название"
                         />
                     </div>
 
                     <div>
-                        <label className="block text-sm font-medium text-gray-700">Description</label>
+                        <label className="block text-sm font-medium text-gray-700">Описание</label>
                         <textarea
                             name="description"
                             value={formData.description}
                             onChange={handleChange}
                             rows={3}
                             className="mt-1 block w-full border border-gray-300 rounded-md px-3 py-2"
-                            placeholder="Enter description (optional)"
+                            placeholder="Введите описание (необизательно)"
                         />
                     </div>
 
                     <div>
-                        <label className="block text-sm font-medium text-gray-700">Link</label>
+                        <label className="block text-sm font-medium text-gray-700">Ссылка</label>
                         <input
                             type="url"
                             name="link"
                             value={formData.link}
                             onChange={handleChange}
                             className="mt-1 block w-full border border-gray-300 rounded-md px-3 py-2"
-                            placeholder="https://example.com (optional)"
+                            placeholder="https://example.com (необизательно)"
                         />
                     </div>
 
                     <div>
-                        <label className="block text-sm font-medium text-gray-700">Priority</label>
+                        <label className="block text-sm font-medium text-gray-700">Приоритет</label>
                         <select
                             name="priority"
                             value={formData.priority}
                             onChange={handleChange}
                             className="mt-1 block w-full border border-gray-300 rounded-md px-3 py-2"
                         >
-                            <option value="LOW">Low</option>
-                            <option value="MEDIUM">Medium</option>
-                            <option value="HIGH">High</option>
+                            <option value="LOW">Низкий</option>
+                            <option value="MEDIUM">Средний</option>
+                            <option value="HIGH">Высокий</option>
                         </select>
                     </div>
 
@@ -130,14 +130,14 @@ export default function AddWishForm({ onClose, onWishAdded }: AddWishFormProps) 
                             className="px-4 py-2 text-gray-600 hover:text-gray-800"
                             disabled={loading}
                         >
-                            Cancel
+                            Отменить
                         </button>
                         <button
                             type="submit"
                             disabled={loading}
                             className="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 disabled:opacity-50"
                         >
-                            {loading ? 'Creating...' : 'Add Wish'}
+                            {loading ? 'Создается...' : 'Создать'}
                         </button>
                     </div>
                 </form>

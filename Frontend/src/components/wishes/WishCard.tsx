@@ -34,13 +34,13 @@ export default function WishCard({ wish, onToggleComplete, onDelete }: WishCardP
                                 : 'bg-green-500 text-white'
                         }`}
                     >
-                        {wish.isCompleted ? 'Undo' : 'Complete'}
+                        {wish.isCompleted ? 'отменен' : 'Выполнен'}
                     </button>
                     <button
                         onClick={() => onDelete(wish.id)}
                         className="px-3 py-1 text-sm bg-red-500 text-white rounded"
                     >
-                        Delete
+                        Удалить
                     </button>
                 </div>
             </div>
@@ -61,7 +61,7 @@ export default function WishCard({ wish, onToggleComplete, onDelete }: WishCardP
                         rel="noopener noreferrer"
                         className="text-blue-500 hover:text-blue-700 text-sm"
                     >
-                        View Link
+                        Перейти по ссылке
                     </a>
                 )}
             </div>

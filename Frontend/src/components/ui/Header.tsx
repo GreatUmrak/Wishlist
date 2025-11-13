@@ -15,12 +15,12 @@ export default function Header({ onAddWish, onLogout }: HeaderProps) {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex justify-between items-center py-6">
                     <div>
-                        <h1 className="text-3xl font-bold text-gray-900">My Wishlist</h1>
+                        <h1 className="text-3xl font-bold text-gray-900">Мой список желаемого</h1>
                         {user && (
                             <div className="mt-2 text-sm text-gray-600">
                                 <p className="flex items-center">
                   <span className="font-medium">
-                    👋 Welcome, {user.name}
+                    👋 Добро пожаловать, {user.name}
                       {user.username && ` (@${user.username})`}
                   </span>
                                 </p>
@@ -46,13 +46,13 @@ export default function Header({ onAddWish, onLogout }: HeaderProps) {
                             onClick={onAddWish}
                             className="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition-colors"
                         >
-                            Add Wish
+                            Добавить желаемое
                         </button>
                         <button
                             onClick={onLogout}
                             className="bg-gray-500 text-white px-4 py-2 rounded-lg hover:bg-gray-600 transition-colors"
                         >
-                            Logout
+                            Разлогиниться
                         </button>
                     </div>
                 </div>
